@@ -20,3 +20,22 @@ jobs:
         run: |
           notes=$(awk '/^## \[/{if(f)exit;f=1;next}f' CHANGELOG.md)
           gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes "$notes" || gh release upload "$GITHUB_REF_NAME" dist/* --clobber
+
+  packagist:
+    needs: release
+    runs-on: ubuntu-latest
+    env:
+      PACKAGIST_USERNAME: ${{ secrets.PACKAGIST_USERNAME }}
+      PACKAGIST_TOKEN: ${{ secrets.PACKAGIST_TOKEN }}
+      PACKAGIST_SAFE_TOKEN: ${{ secrets.PACKAGIST_SAFE_TOKEN }}
+    steps:
+      - name: Register (first release) and update the package on Packagist
+        if: ${{ env.PACKAGIST_USERNAME != '' && env.PACKAGIST_TOKEN != '' }}
+        run: |
+          body="{\"repository\":{\"url\":\"https://github.com/${GITHUB_REPOSITORY}\"}}"
+          # an already registered package makes create-package return an error, which is ignored
+          curl -sS -X POST -H 'Content-Type: application/json' "https://packagist.org/api/create-package?username=${PACKAGIST_USERNAME}&apiToken=${PACKAGIST_TOKEN}" -d "$body" || true
+          echo
+          curl -fsS -X POST -H 'Content-Type: application/json' "https://packagist.org/api/update-package?username=${PACKAGIST_USERNAME}&apiToken=${PACKAGIST_SAFE_TOKEN:-$PACKAGIST_TOKEN}" -d "$body"
+      - if: ${{ env.PACKAGIST_USERNAME == '' || env.PACKAGIST_TOKEN == '' }}
+        run: echo "Packagist secrets not set - skipping"

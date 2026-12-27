@@ -18,8 +18,6 @@ jobs:
           php-version: ${{ matrix.php }}
           tools: composer:v2
           coverage: none
-      - name: Fetch HiTechCloud PHP SDK (v2.0.0)
-        run: git clone --depth 1 -b v2.0.0 https://github.com/hitechcloudvn/hitechcloud-sdk vendor-src/hitechcloud-sdk
       - run: composer update --no-interaction --prefer-dist
       - name: Lint
         run: find src tests -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null

@@ -59,7 +59,7 @@ If the account credit does not cover an invoice, the result says so (`invoicePai
 composer require hitechcloud/reseller
 ```
 
-The SDK is not on Packagist yet; add it as a path or VCS repository (see `composer.json`), or use a release zip of a platform module, which bundles everything.
+The package and its dependency `hitechcloud/sdk` are on Packagist; a release zip of a platform module also bundles everything.
 
 ## Usage
 
@@ -81,7 +81,6 @@ OTE (`https://ote.hitechcloud.vn/api`) signs you in with your own my.hitechcloud
 ## Development
 
 ```bash
-git clone --depth 1 -b v2.0.0 https://github.com/hitechcloudvn/hitechcloud-sdk vendor-src/hitechcloud-sdk
 composer install
 vendor/bin/phpunit && vendor/bin/phpstan analyse && vendor/bin/phpcs
 ```

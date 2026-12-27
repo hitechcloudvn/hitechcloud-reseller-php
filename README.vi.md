@@ -59,7 +59,7 @@ Khi số dư không đủ trả hoá đơn, kết quả ghi rõ (`invoicePaid = 
 composer require hitechcloud/reseller
 ```
 
-SDK chưa có trên Packagist: thêm dạng path hoặc VCS repository (xem `composer.json`), hoặc dùng gói zip phát hành của module nền tảng (đã kèm đủ thư viện).
+Gói này và `hitechcloud/sdk` đều có trên Packagist; gói zip phát hành của module nền tảng cũng đã kèm đủ thư viện.
 
 ## Thử trên OTE trước
 
@@ -68,7 +68,6 @@ OTE (`https://ote.hitechcloud.vn/api`) đăng nhập bằng chính tài khoản 
 ## Phát triển
 
 ```bash
-git clone --depth 1 -b v2.0.0 https://github.com/hitechcloudvn/hitechcloud-sdk vendor-src/hitechcloud-sdk
 composer install
 vendor/bin/phpunit && vendor/bin/phpstan analyse && vendor/bin/phpcs
 ```
