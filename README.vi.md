@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-Lõi cấp phát dịch vụ trung lập nền tảng, dùng chung cho các module đại lý HiTechCloud trên **Blesta, FOSSBilling, Paymenter, ClientExec và Upmind**. Đại lý bán lại dịch vụ của [my.hitechcloud.vn](https://my.hitechcloud.vn) dưới thương hiệu riêng thông qua **User API** công khai.
+Lõi cấp phát dịch vụ trung lập nền tảng, dùng chung cho các module đại lý HiTechCloud trên **Blesta, FOSSBilling, Paymenter và ClientExec**. Đại lý bán lại dịch vụ của [my.hitechcloud.vn](https://my.hitechcloud.vn) dưới thương hiệu riêng thông qua **User API** công khai.
 
 Toàn bộ phần HTTP (xác thực, làm mới token, thử lại, giới hạn tần suất) do SDK chính thức [`hitechcloud/sdk`](https://github.com/hitechcloudvn/hitechcloud-sdk) (v2.0.0) đảm nhiệm. Gói này chỉ thêm những gì nền tảng billing cần:
 

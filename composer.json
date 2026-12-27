@@ -1,6 +1,6 @@
 {
     "name": "hitechcloud/reseller",
-    "description": "Platform-neutral reseller provisioning engine for the HiTechCloud User API (used by the Blesta, FOSSBilling, Paymenter, ClientExec and Upmind modules)",
+    "description": "Platform-neutral reseller provisioning engine for the HiTechCloud User API (used by the Blesta, FOSSBilling, Paymenter and ClientExec modules)",
     "type": "library",
     "license": "MIT",
     "homepage": "https://github.com/hitechcloudvn/hitechcloud-reseller-php",

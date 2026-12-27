@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.vi.md)
 
-Platform-neutral provisioning engine used by the HiTechCloud reseller modules for **Blesta, FOSSBilling, Paymenter, ClientExec and Upmind**. It lets a reseller sell services of [my.hitechcloud.vn](https://my.hitechcloud.vn) under their own brand through the public **HiTechCloud User API**.
+Platform-neutral provisioning engine used by the HiTechCloud reseller modules for **Blesta, FOSSBilling, Paymenter and ClientExec**. It lets a reseller sell services of [my.hitechcloud.vn](https://my.hitechcloud.vn) under their own brand through the public **HiTechCloud User API**.
 
 All HTTP work (authentication, token refresh, retries, rate limits) is done by the official SDK [`hitechcloud/sdk`](https://github.com/hitechcloudvn/hitechcloud-sdk) (v2.0.0). This package only adds what billing platforms need:
 
