@@ -1,0 +1,648 @@
+{
+  "cloudserver": [
+    {
+      "key": "cloud-server-2026",
+      "title": "Cloud Server 2026",
+      "page": "/cloud-server-2026",
+      "categories": [
+        "cloud-server-2026"
+      ]
+    },
+    {
+      "key": "cloud-server-amd-epyc",
+      "title": "Cloud Server AMD EPYC",
+      "page": "/cloud-server-amd-epyc",
+      "categories": [
+        "cloud-sever-amd-epyc"
+      ]
+    },
+    {
+      "key": "cloud-vds",
+      "title": "Cloud VDS",
+      "page": "/cloud-vds",
+      "categories": [
+        "cloud-vds"
+      ]
+    },
+    {
+      "key": "cloud-server-openclaw",
+      "title": "Cloud Server OpenClaw",
+      "page": "/cloud-server-openclaw",
+      "categories": [
+        "cloud-openclaw-"
+      ]
+    },
+    {
+      "key": "cloud-hermes-agent",
+      "title": "Cloud Hermes Agent",
+      "page": "/cloud-hermes-agent",
+      "categories": [
+        "hermes-agent"
+      ]
+    },
+    {
+      "key": "dedicated-private-cloud",
+      "title": "Dedicated Private Cloud",
+      "page": "/dedicated-private-cloud",
+      "categories": [
+        "dedicated-private-cloud",
+        "hi-tech-virtual-private-cloud--vdpc-"
+      ]
+    },
+    {
+      "key": "vmware-virtualisation",
+      "title": "VMware Virtualisation",
+      "page": "/vmware-virtualisation",
+      "categories": [
+        "vmware-virtualisation"
+      ]
+    },
+    {
+      "key": "auto-scaling",
+      "title": "Auto Scaling",
+      "page": "/hitechcloud-auto-scaling",
+      "categories": [
+        "auto-scaling"
+      ]
+    },
+    {
+      "key": "cloud-instances",
+      "title": "Cloud Instances",
+      "page": "/cloud-instances",
+      "categories": [
+        "cloud-virtual-machine",
+        "enterprise-cloud"
+      ]
+    },
+    {
+      "key": "vcloudstack",
+      "title": "vCloudstack",
+      "page": "/hitechcloud-vcloudstack",
+      "categories": [
+        "cloud-virtual-machine"
+      ]
+    },
+    {
+      "key": "smart-x-dedicated",
+      "title": "Smart X-dedicated Server",
+      "page": "/cloud-server-2026",
+      "categories": [
+        "smart-x-dedicated-server"
+      ]
+    },
+    {
+      "key": "pay-as-you-go",
+      "title": "Pay-as-you-go VPS",
+      "page": "/cloud-server-2026",
+      "categories": [
+        "pay-as-you-go",
+        "pay-as-you-go-vps-frankfurt",
+        "pay-as-you-go-vps-hong-kong",
+        "pay-as-you-go-vps-singapore",
+        "pay-as-you-go-vps-tokyo",
+        "pay-as-you-go-vps-usa--san-jose-"
+      ]
+    }
+  ],
+  "dedicated": [
+    {
+      "key": "colocation",
+      "title": "Colocation",
+      "page": "/colocation",
+      "categories": [
+        "colocation-viet-nam",
+        "vcolo",
+        "130-colocation-hcm-01",
+        "vhpc-colocation",
+        "colocation"
+      ]
+    },
+    {
+      "key": "dedicated-server-vn",
+      "title": "Dedicated Server VN",
+      "page": "/dedicated-server-tai-viet-nam",
+      "categories": [
+        "dedicated-server-t-i-vi-t-nam"
+      ]
+    },
+    {
+      "key": "dedicated-server-vx1",
+      "title": "Dedicated Server VX1",
+      "page": "/dedicated-server-vx1",
+      "categories": [
+        "dedicated-server-vx1-"
+      ]
+    },
+    {
+      "key": "dedicated-server-singapore",
+      "title": "Dedicated Server Singapore",
+      "page": "/dedicated-server-singapore",
+      "categories": [
+        "dedicated-server-t-i-singapore"
+      ]
+    },
+    {
+      "key": "dedicated-server-usa",
+      "title": "Dedicated Server USA",
+      "page": "/dedicated-server-tai-viet-nam",
+      "categories": [
+        "dedicated-server-t---i-m----usa"
+      ]
+    },
+    {
+      "key": "bare-metal-gpu",
+      "title": "Bare Metal GPU",
+      "page": "/bare-metal-gpu",
+      "categories": [
+        "bare-metal-gpu",
+        "dedicated-gpu"
+      ]
+    },
+    {
+      "key": "physical-server-rental",
+      "title": "Thuê Máy Chủ Vật Lý",
+      "page": "/thue-may-chu-vat-ly-hitechcloud",
+      "categories": [
+        "thue-may-chu-vat-ly-vn"
+      ]
+    },
+    {
+      "key": "server-clearance",
+      "title": "Máy Chủ Thanh Lý",
+      "page": "/may-chu-thanh-ly",
+      "categories": [
+        "may-chu-thanh-ly"
+      ]
+    },
+    {
+      "key": "server-purchase",
+      "title": "Mua Máy chủ",
+      "page": "/mua-may-chu",
+      "categories": [
+        "mua-may-chu"
+      ]
+    }
+  ],
+  "gpu": [
+    {
+      "key": "gpu-instance",
+      "title": "GPU Instance",
+      "page": "/gpu-instance",
+      "categories": [
+        "gpu-cloud",
+        "nvidia-l40s",
+        "nvidia-l40",
+        "nvidia-a10g",
+        "nvidia-a30",
+        "nvidia-a40",
+        "nvidia-a16",
+        "-nvidia-a4000",
+        "nvidia-rtx-4000-ada",
+        "nvidia-a5000",
+        "nvidia-a6000",
+        "nvidia-rtx-6000-ada",
+        "nvidia-rtx-pro-6000",
+        "nvidia-l4",
+        "rtx-5090",
+        "nvidia-rtx-4090",
+        "nvidia-v100",
+        "nvidia-a100-pcie"
+      ]
+    },
+    {
+      "key": "nvidia-b300",
+      "title": "NVIDIA B300 SXM6",
+      "page": "/nvidia-b300-sxm6",
+      "categories": [
+        "nvidia--b300-sxm6"
+      ]
+    },
+    {
+      "key": "nvidia-dgx-b200",
+      "title": "NVIDIA DGX B200",
+      "page": "/nvidia-dgx-b200",
+      "categories": [
+        "nvidia-dgx-b200"
+      ]
+    },
+    {
+      "key": "nvidia-dgx-h100",
+      "title": "NVIDIA DGX H100",
+      "page": "/nvidia-dgx-h100",
+      "categories": [
+        "nvidia-dgx-h100",
+        "nvidia-dgx-h200",
+        "nvidia-dgx-a100"
+      ]
+    },
+    {
+      "key": "gpu-clusters",
+      "title": "GPU Clusters",
+      "page": "/gpu-clusters",
+      "categories": [
+        "gpu-cloud"
+      ]
+    },
+    {
+      "key": "model-as-a-service",
+      "title": "Model as a Service (MaaS)",
+      "page": "/model-as-a-service-maas",
+      "categories": [
+        "model-as-a-service--vmaas-"
+      ]
+    },
+    {
+      "key": "ai-platform",
+      "title": "AI Platform",
+      "page": "/ai-platform",
+      "categories": [
+        "ai-platform",
+        "notebook-instance"
+      ]
+    },
+    {
+      "key": "gpu-extra",
+      "title": "GPU Clusters / DGX Spark",
+      "page": "/gpu-clusters",
+      "categories": [
+        "gpu-clusters",
+        "nvidia-dgx-spark"
+      ]
+    }
+  ],
+  "storage": [
+    {
+      "key": "vstorage",
+      "title": "vStorage",
+      "page": "/vstorage",
+      "categories": [
+        "vstorage"
+      ]
+    },
+    {
+      "key": "cloud-object-storage",
+      "title": "Cloud Object Storage",
+      "page": "/cloud-object-storage",
+      "categories": [
+        "cloud-object-storage",
+        "object-storage-s3-hn01"
+      ]
+    },
+    {
+      "key": "enterprise-file-storage",
+      "title": "Enterprise File Storage",
+      "page": "/enterprise-file-storage",
+      "categories": [
+        "enterprise-file-storage"
+      ]
+    },
+    {
+      "key": "ha-nas",
+      "title": "HA-NAS",
+      "page": "/ha-nas",
+      "categories": [
+        "ha-nas"
+      ]
+    },
+    {
+      "key": "backup",
+      "title": "Cloud Backup Center",
+      "page": "/cloud-backup-center",
+      "categories": [
+        "backup-service"
+      ]
+    }
+  ],
+  "hostingemail": [
+    {
+      "key": "v-hosting",
+      "title": "V-Hosting",
+      "page": "/v-hosting",
+      "categories": [
+        "v---hosting",
+        "40-nvme-hosting"
+      ]
+    },
+    {
+      "key": "hitechmail",
+      "title": "HiTechMail",
+      "page": "/hitechmail",
+      "categories": [
+        "hitechmail"
+      ]
+    },
+    {
+      "key": "vmail",
+      "title": "vMail",
+      "page": "/vmail",
+      "categories": [
+        "vmail---email-t-n-mi-n-gi--r-"
+      ]
+    },
+    {
+      "key": "email-server",
+      "title": "Email Server",
+      "page": "/email-server",
+      "categories": [
+        "email-server"
+      ]
+    },
+    {
+      "key": "google-workspace",
+      "title": "Google Workspace",
+      "page": "/google-workspace",
+      "categories": [
+        "google-workspace"
+      ]
+    },
+    {
+      "key": "email-extra",
+      "title": "Email Relay / Business / Hybrid",
+      "page": "/email-relay",
+      "categories": [
+        "email-relay",
+        "email-business-",
+        "email-hybrid"
+      ]
+    }
+  ],
+  "ssl": [
+    {
+      "key": "ssl-certificates",
+      "title": "SSL Certificates",
+      "page": "/ssl-certificates",
+      "categories": [
+        "sectigo-ssl",
+        "digicert-ssl",
+        "globalsign-ssl-certifcates",
+        "code-signing-certificate",
+        "ssl"
+      ]
+    }
+  ],
+  "dns": [
+    {
+      "key": "dns-zone",
+      "title": "DNS Zone",
+      "page": "/ten-mien",
+      "categories": [
+        "dns-zone"
+      ]
+    },
+    {
+      "key": "managed-dns",
+      "title": "HiTechCloud Managed DNS",
+      "page": "/ten-mien",
+      "categories": [
+        "hitechcloud-managed-dns"
+      ]
+    }
+  ],
+  "licenses": [
+    {
+      "key": "cpanel",
+      "title": "cPanel/WHM",
+      "page": "/cpanel-whm",
+      "categories": [
+        "cpanel-whm"
+      ]
+    },
+    {
+      "key": "directadmin",
+      "title": "DirectAdmin",
+      "page": "/directadmin-license",
+      "categories": [
+        "directadmin-license"
+      ]
+    },
+    {
+      "key": "plesk",
+      "title": "Plesk",
+      "page": "/plesk-obsidian-license",
+      "categories": [
+        "plesk-obsidian"
+      ]
+    },
+    {
+      "key": "cloudlinux",
+      "title": "CloudLinux",
+      "page": "/cloudlinux-license",
+      "categories": [
+        "cloudlinux-license"
+      ]
+    },
+    {
+      "key": "jetbackup",
+      "title": "JetBackup",
+      "page": "/jetbackup-license",
+      "categories": [
+        "jetbackup"
+      ]
+    },
+    {
+      "key": "imunify360",
+      "title": "Imunify360",
+      "page": "/imunify360-license",
+      "categories": [
+        "imunify360"
+      ]
+    },
+    {
+      "key": "litespeed",
+      "title": "LiteSpeed Enterprise",
+      "page": "/litespeed-enterprise",
+      "categories": [
+        "litespeed"
+      ]
+    },
+    {
+      "key": "softaculous",
+      "title": "Softaculous",
+      "page": "/softaculous-license",
+      "categories": [
+        "softaculous"
+      ]
+    },
+    {
+      "key": "kaspersky",
+      "title": "Kaspersky",
+      "page": "/hitechcloud-x-microsoft",
+      "categories": [
+        "phan-mem-kaspersky",
+        "kaspersky"
+      ]
+    },
+    {
+      "key": "microsoft",
+      "title": "Microsoft",
+      "page": "/hitechcloud-x-microsoft",
+      "categories": [
+        "microsoft-365",
+        "microsoft-copilot",
+        "microsoft-dynamics-365",
+        "microsoft-power-platform",
+        "microsoft-security",
+        "microsoft-teams",
+        "microsoft-spla",
+        "microsoft-volume-licensing",
+        "microsoft-applications",
+        "microsoft-windows",
+        "microsoft-nonprofit",
+        "microsoft-azure"
+      ]
+    },
+    {
+      "key": "hostbill-whmcs-module",
+      "title": "Module HostBill and WHMCS",
+      "page": "/dich-vu-developer-module-hostbill-whmcs-chuyen-nghiep",
+      "categories": [
+        "module-hostbill"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "key": "kubernetes",
+      "title": "vKS / vMKS Kubernetes",
+      "page": "/vks-kubernetes",
+      "categories": [
+        "126-kubernetes-"
+      ]
+    },
+    {
+      "key": "managed-database",
+      "title": "Managed Database (vDB)",
+      "page": "/vdb-mysql",
+      "categories": [
+        "database-as-a-service",
+        "kafka",
+        "vdb-opensearch",
+        "hitechcloud-caching-service--vcas-",
+        "mariadb",
+        "mysql",
+        "postgresql",
+        "redis",
+        "hitechcloud-queue-service-vkqs",
+        "managed-database"
+      ]
+    },
+    {
+      "key": "cloud-firewall",
+      "title": "vCWAF Cloud Firewall",
+      "page": "/hitechcloud-vcwaf-cloud-firewall",
+      "categories": [
+        "cloud-firewall",
+        "vcwaf"
+      ]
+    },
+    {
+      "key": "vwaf",
+      "title": "HiTechCloud vWAF",
+      "page": "/hitechcloud-vwaf",
+      "categories": [
+        "hitechcloud-waf"
+      ]
+    },
+    {
+      "key": "anti-ddos",
+      "title": "HiTechCloud Anti-DDoS",
+      "page": "/hitechcloud-vwaf",
+      "categories": [
+        "hitechcloud-anti-ddos"
+      ]
+    },
+    {
+      "key": "vcsmp",
+      "title": "vCSMP",
+      "page": "/cyber-security-maturity-program-vcsmp",
+      "categories": [
+        "hitechcloud-vcsmp"
+      ]
+    },
+    {
+      "key": "vsoc",
+      "title": "Virtual SOC",
+      "page": "/soc-threat-intelligence",
+      "categories": [
+        "virtual-soc--vsoc-"
+      ]
+    },
+    {
+      "key": "endpoint-security",
+      "title": "Endpoint Security",
+      "page": "/hitechcloud-threat-hunting",
+      "categories": [
+        "endpoint-security",
+        "vcloudrity"
+      ]
+    },
+    {
+      "key": "vmonitor",
+      "title": "vMonitor Platform",
+      "page": "/hitechcloud-vmonitor-platform",
+      "categories": [
+        "vmonitor-platform",
+        "vmonitor-platform-metric-",
+        "vmonitor-platform-log"
+      ]
+    },
+    {
+      "key": "synthetic-monitoring",
+      "title": "Synthetic Monitoring",
+      "page": "/synthetic-monitoring",
+      "categories": [
+        "synthetic-monitoring"
+      ]
+    },
+    {
+      "key": "ai-gateway",
+      "title": "AI Gateway",
+      "page": "/ai-platform",
+      "categories": [
+        "ai-gateway"
+      ]
+    },
+    {
+      "key": "blockchain-node",
+      "title": "Blockchain Node",
+      "page": "/blockchain-node",
+      "categories": [
+        "blockchain-node"
+      ]
+    },
+    {
+      "key": "vcdn",
+      "title": "vCDN",
+      "page": "/vcdn",
+      "categories": [
+        "vcdn"
+      ]
+    },
+    {
+      "key": "vpn",
+      "title": "Virtual Private Network (VPN)",
+      "page": "/virtual-private-network-vpn",
+      "categories": [
+        "virtual-private-network--vpn-"
+      ]
+    },
+    {
+      "key": "ip-ranges",
+      "title": "IP address ranges",
+      "page": "/colocation",
+      "categories": [
+        "v-ng--a-ch--ip"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "key": "domains",
+      "title": "Đăng ký tên miền",
+      "page": "/ten-mien",
+      "categories": [
+        "ten-mien"
+      ]
+    }
+  ]
+}

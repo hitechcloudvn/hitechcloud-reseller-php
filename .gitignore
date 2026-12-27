@@ -1,0 +1,14 @@
+/vendor/
+vendor/
+/vendor-src/
+/build/
+/dist/
+composer.local.json
+composer.local.lock
+.phpunit.cache/
+.phpunit.result.cache
+*.zip
+.env
+.idea/
+.vscode/
+composer.lock

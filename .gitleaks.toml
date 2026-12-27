@@ -1,0 +1,7 @@
+title = "hitechcloud"
+[extend]
+useDefault = true
+[[rules]]
+id = "hitechcloud-pat"
+description = "HiTechCloud personal access token"
+regex = '''hb(uat|ote)_[A-Za-z0-9_\-]{16,}'''

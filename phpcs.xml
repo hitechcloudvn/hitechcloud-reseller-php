@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<ruleset name="hitechcloud">
+  <rule ref="PSR12"/>
+  <rule ref="Generic.Files.LineLength"><properties><property name="lineLimit" value="180"/><property name="absoluteLineLimit" value="0"/></properties></rule>
+  <file>src</file>
+  <file>tests</file>
+</ruleset>

@@ -1,0 +1,8 @@
+/tests export-ignore
+/.github export-ignore
+/vendor-src export-ignore
+/phpunit.xml export-ignore
+/phpstan.neon export-ignore
+/phpcs.xml export-ignore
+/.gitleaks.toml export-ignore
+* text=auto eol=lf
