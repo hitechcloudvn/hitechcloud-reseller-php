@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here ([Keep a Changelog](https://keepachangelog.com), [SemVer](https://semver.org)).
 
+## [0.1.2] - 2026-12-27
+
+### Fixed
+- Package description and README listed an Upmind module that does not exist.
+
 ## [0.1.1] - 2026-12-27
 
 ### Changed

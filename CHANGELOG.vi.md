@@ -1,5 +1,10 @@
 # Nhật ký thay đổi
 
+## [0.1.2] - 2026-12-27
+
+### Sửa
+- Mô tả gói và README ghi có module Upmind nhưng chưa có.
+
 ## [0.1.1] - 2026-12-27
 
 ### Thay đổi
